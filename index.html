@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Go Younjung — Fan Page</title>
+  <meta name="description" content="Halaman satu halaman tentang Go Younjung: biografi, discography, galeri, dan kontak." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#112031; --accent:#ff6b81; --muted:#9aa7b2; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --maxw:1000px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:linear-gradient(180deg,var(--bg),#071021 80%); color:#e6f0f6; -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw); margin:36px auto; padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:140px;height:140px;border-radius:18px;flex:0 0 140px;background:linear-gradient(135deg,#243447,#173043);display:grid;place-items:center;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,0.6)}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px}
+    nav{margin-left:auto}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-weight:600}
+    .card{background:linear-gradient(180deg,var(--card),rgba(10,20,30,0.9));padding:18px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.6);margin-top:18px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .avatar{width:96px;height:96px;flex:0 0 96px}}
+    .bio p{color:#d9e8ef;line-height:1.6}
+    .tag{display:inline-block;background:var(--glass);padding:6px 10px;border-radius:999px;margin-right:8px;color:var(--muted);font-weight:600}
+    .actions{margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#ff8aa3);color:white;text-decoration:none;font-weight:700;margin-right:8px;box-shadow:0 6px 20px rgba(255,107,129,0.12)}
+    .list{display:flex;flex-direction:column;gap:10px}
+    .list .item{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;justify-content:space-between;align-items:center}
+    .small{font-size:13px;color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    @media (max-width:600px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    .gallery .g{background:linear-gradient(180deg,#111827,#0b1b26);height:110px;border-radius:10px;display:block;overflow:hidden}
+    footer{margin-top:22px;color:var(--muted);text-align:center;font-size:13px}
+    /* simple smooth scroll behavior */
+    html{scroll-behavior:smooth}
+    /* hero badge */
+    .badge{display:inline-block;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,0.04);color:var(--accent);font-weight:800;margin-bottom:10px}
+    .music-list{display:flex;flex-direction:column;gap:8px}
+    .track{display:flex;gap:12px;align-items:center}
+    .track .play{width:44px;height:44px;border-radius:8px;background:rgba(255,255,255,0.03);display:grid;place-items:center}
+    .credits{font-size:13px;color:var(--muted);margin-top:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar card">
+        <!-- Ganti src dengan foto Go Younjung jika tersedia -->
+        <img src="https://via.placeholder.com/600x600?text=Go+Younjung" alt="Go Younjung">
+      </div>
+      <div>
+        <div class="badge">K-pop · Actress · Model</div>
+        <h1>Go Younjung</h1>
+        <div class="sub">Profil singkat — penyanyi, aktris, dan model Korea Selatan</div>
+        <div class="actions">
+          <a class="btn" href="#biografi">Tentang</a>
+          <a class="btn" href="#musik">Musik</a>
+          <a class="btn" href="#galeri">Galeri</a>
+        </div>
+      </div>
+      <nav>
+        <a href="#biografi">Biografi</a>
+        <a href="#musik">Diskografi</a>
+        <a href="#galeri">Galeri</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <section>
+        <article id="biografi" class="card bio">
+          <h2>Biografi singkat</h2>
+          <p>
+            Go Younjung (고윤정) dikenal sebagai artis multitalenta Korea Selatan — berkarier sebagai idol, model,
+            dan aktris. Dia mendapatkan perhatian publik lewat penampilannya yang memikat dan kemampuan
+            akting yang kuat. Halaman ini dibuat sebagai fan page sederhana untuk mengenal profil, karya, dan
+            momen-momen terbaiknya.
+          </p>
+          <p class="small">
+            Catatan: Isi di atas singkat — jika kamu mau aku bisa menambahkan tanggal lahir, agensi, dan peran
+            terkenal secara lebih rinci.
+          </p>
+
+          <div style="margin-top:12px">
+            <span class="tag">Agensi: —</span>
+            <span class="tag">Debut: —</span>
+            <span class="tag">Genre: K-pop, Dance, Pop</span>
+          </div>
+        </article>
+
+        <article id="musik" class="card" style="margin-top:18px">
+          <h2>Diskografi & Lagu Pilihan</h2>
+          <div class="music-list">
+            <div class="track item">
+              <div style="display:flex;gap:12px;align-items:center">
+                <div class="play">▶</div>
+                <div>
+                  <div style="font-weight:700">Single / Track Name</div>
+                  <div class="small">Tahun — Keterangan singkat</div>
+                </div>
+              </div>
+              <div class="small">Durasi</div>
+            </div>
+
+            <div class="track item">
+              <div style="display:flex;gap:12px;align-items:center">
+                <div class="play">▶</div>
+                <div>
+                  <div style="font-weight:700">Track 2</div>
+                  <div class="small">Tahun — Collab / OST / dll.</div>
+                </div>
+              </div>
+              <div class="small">Durasi</div>
+            </div>
+
+          </div>
+
+          <div class="credits">
+            Ingin menambahkan single, album, atau link YouTube? Ganti teks di atas atau tambah embed YouTube.
+          </div>
+
+        </article>
+
+        <article id="galeri" class="card" style="margin-top:18px">
+          <h2>Galeri</h2>
+          <div class="gallery">
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+1" alt="Foto 1" style="width:100%;height:100%;object-fit:cover"></a>
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+2" alt="Foto 2" style="width:100%;height:100%;object-fit:cover"></a>
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+3" alt="Foto 3" style="width:100%;height:100%;object-fit:cover"></a>
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+4" alt="Foto 4" style="width:100%;height:100%;object-fit:cover"></a>
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+5" alt="Foto 5" style="width:100%;height:100%;object-fit:cover"></a>
+            <a class="g" href="#"><img src="https://via.placeholder.com/600x400?text=Photo+6" alt="Foto 6" style="width:100%;height:100%;object-fit:cover"></a>
+          </div>
+        </article>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <div class="list">
+            <div class="item"><div>Nama Lengkap</div><div class="small">Go Younjung</div></div>
+            <div class="item"><div>Profesi</div><div class="small">Penyanyi · Aktris · Model</div></div>
+            <div class="item"><div>Populer Untuk</div><div class="small">Penampilan panggung & akting</div></div>
+            <div class="item"><div>Fans</div><div class="small">—</div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Latest Video</h3>
+          <!-- Ganti src iframe dengan link YouTube/video yang sesuai -->
+          <div style="position:relative;padding-top:56.25%"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px" src="https://www.youtube.com/embed/" title="YouTube video" allowfullscreen></iframe></div>
+          <p class="small" style="margin-top:8px">Embed video: ganti src di iframe dengan ID video YouTube.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Contact / Social</h3>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <a class="item" href="#" style="text-decoration:none;color:var(--muted)">Instagram</a>
+            <a class="item" href="#" style="text-decoration:none;color:var(--muted)">Twitter</a>
+            <a class="item" href="#" style="text-decoration:none;color:var(--muted)">Fan Cafe</a>
+          </div>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      © Fan page sederhana • Buatannya oleh kamu — modifikasi sesuka hati.
+    </footer>
+  </div>
+</body>
+</html>
